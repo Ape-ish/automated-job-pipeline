@@ -1,0 +1,22 @@
+﻿# Development Environments
+.env
+venv/
+env/
+__pycache__/
+*.pyc
+
+# User-Specific Artifacts & State Data
+master_resume.md
+seen_jobs.txt
+cyber_jobs_digest.md
+
+# Pipeline Output Directories
+Targeted_Applications/
+*.pdf
+*.docx
+
+# IDE / OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
